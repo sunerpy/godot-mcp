@@ -221,7 +221,7 @@ jobs:
       # the byte-pinned trees) are checked here, at the version the Makefile pins.
       - name: Setup Node for oxfmt
         if: matrix.check == 'format'
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
 
@@ -597,7 +597,7 @@ jobs:
           cache-targets: false
 
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: cargo-llvm-cov@0.8.7
 
