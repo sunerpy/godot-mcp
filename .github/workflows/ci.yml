@@ -221,7 +221,7 @@ jobs:
       # the byte-pinned trees) are checked here, at the version the Makefile pins.
       - name: Setup Node for oxfmt
         if: matrix.check == 'format'
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
 
@@ -597,7 +597,7 @@ jobs:
           cache-targets: false
 
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+        uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-llvm-cov@0.8.7
 
@@ -618,7 +618,7 @@ jobs:
       # outage, the upload does nothing and the job stays as the gate left it.
       - name: Upload coverage to Codecov
         if: always()
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: target/coverage-report/lcov.info
           fail_ci_if_error: false
